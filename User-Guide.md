@@ -65,10 +65,7 @@ There are three types of logging of each training.
 * Type `python main.py --mode=download_data` you can download data without starting training
 * The program will use the configurations in `nntrader/nntrader/net_config` to select coins and
   download necessary data to train the network.
-* The downloading speed is very slow and sometimes even have timeout error on computers in China
-    * It seems that vpn did not help a lot.
-    * The workstation in xjtlu sometimes have acceptable downloading speed.
-    * Amazon and Google cloud servers download very fast.
+* The downloading speed could be very slow and sometimes even have timeout error in China
 
 ## Back-test
 * Type `python main.py --mode=backtest --algo=1` to conduct
@@ -93,7 +90,6 @@ the index of nnagent
 * result is
 ![](http://oan6f7zbh.bkt.clouddn.com/17-4-23/91567996-file_1492914862957_4f40.png)
 * a sample csv file https://drive.google.com/open?id=0Bz5He3MSOBUtNnZFRGFaRUhDZW8
-* In order to run this sample, a larger database file, covering longer timespan, may be needed https://drive.google.com/open?id=0Bz5He3MSOBUtQUJVVkpoMTBDcG8
 
 ## present backtest results in a table
 * type `python main.py --mode=table --algos=40,olmar,ons --labels=nntrader,olmar,ons`
